@@ -1,0 +1,3 @@
+- [x] Correct Projet/templates/author/list.html.twig to extend base.html.twig
+- [ ] Correct Projet/templates/author/showAuthor.html.twig to extend base.html.twig
+- [ ] Correct Projet/templates/author/show.html.twig to extend base.html.twig
